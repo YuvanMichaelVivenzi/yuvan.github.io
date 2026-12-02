@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal developer portfolio of Vemula Yuvan Michael Vivenzi — B.Tech student exploring frontend development, computer science fundamentals, operating systems, and embedded systems.">
+  <title>Vemula Yuvan Michael Vivenzi — Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky macOS-inspired Liquid Glass Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Go to top of portfolio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Yuvan</span>
+      </a>
+
+      <nav class="navbar" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Open navigation menu">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero section" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb ambient-orb-scarlet"></div>
+        <div class="ambient-orb ambient-orb-coral"></div>
+        <div class="ambient-orb ambient-orb-amber"></div>
+        <div class="ambient-grid"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.Tech Student &amp; Aspiring Software Developer
+          </p>
+          <h1 id="hero-title" class="hero-title">Vemula Yuvan Michael Vivenzi</h1>
+          <p class="hero-tagline">Exploring technology. Building experiences. Learning relentlessly.</p>
+          <p class="hero-intro">
+            Hey, I'm Vemula Yuvan Michael Vivenzi. A developer, technology enthusiast, and lifelong learner passionate
+            about building thoughtful digital experiences.
+          </p>
+          <p class="hero-description">
+            I'm an undergraduate engineering student in Hyderabad who enjoys understanding how software and hardware fit
+            together—from crafting responsive web interfaces to exploring operating systems and prototyping with
+            embedded sensors.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-card glass-surface" aria-label="Developer profile summary" data-reveal>
+          <div class="window-chrome" aria-hidden="true">
+            <span class="chrome-dot chrome-red"></span>
+            <span class="chrome-dot chrome-amber"></span>
+            <span class="chrome-dot chrome-muted"></span>
+            <span class="window-title">profile.overview</span>
+          </div>
+
+          <div class="hero-card-body">
+            <div class="profile-row">
+              <span class="profile-label">Focus</span>
+              <span class="profile-value">Frontend, CS Fundamentals &amp; UI/UX</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-label">Environments</span>
+              <span class="profile-value">macOS · Linux · Zed · VS Code · Xcode</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-label">Exploring</span>
+              <span class="profile-value">React.js · Python · SwiftUI · GenAI</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-label">Hardware Lab</span>
+              <span class="profile-value">Arduino UNO R4 · ESP32 · IoT Sensors</span>
+            </div>
+          </div>
+
+          <div class="hero-card-footer">
+            <span class="badge badge-warm">Hyderabad, India</span>
+            <span class="badge badge-outline">Continuous Learner</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">01 · About Me</p>
+          <h2 id="about-heading" class="section-title">Curious by nature, hands-on by habit.</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative surface-card" data-reveal>
+            <p>
+              I'm a B.Tech student with a strong curiosity for how technology works beneath the surface. Rather than
+              only reading theory, I prefer building practical projects where I can test ideas, inspect how systems
+              behave, and learn through real implementation.
+            </p>
+            <p>
+              A big part of my learning revolves around strengthening computer science fundamentals while experimenting
+              with modern frontend development. I care deeply about creating polished user experiences—clean typography,
+              thoughtful spacing, and interfaces that feel responsive and intentional.
+            </p>
+            <p>
+              Outside of web code, I spend time exploring macOS and Linux environments, customizing developer tooling,
+              tinkering with Swift and SwiftUI, and prototyping sensor-driven hardware systems.
+            </p>
+
+            <ul class="about-highlights">
+              <li>Building practical projects from scratch to reinforce fundamentals</li>
+              <li>Exploring operating systems, terminal workflows, and developer tools</li>
+              <li>Experimenting with responsive web design and interactive UI states</li>
+              <li>Learning how software architecture connects with real-world hardware</li>
+            </ul>
+          </div>
+
+          <div class="about-interests" data-reveal>
+            <h3 class="subsection-heading">Areas of Interest</h3>
+            <div class="interests-grid">
+              <article class="interest-tile">
+                <h4>Frontend Development</h4>
+                <p>Semantic HTML5, modern CSS Grid &amp; Flexbox, and clean vanilla JavaScript.</p>
+              </article>
+              <article class="interest-tile">
+                <h4>CS Fundamentals</h4>
+                <p>Understanding data structures, logic, memory, and how systems operate.</p>
+              </article>
+              <article class="interest-tile">
+                <h4>UI/UX Design</h4>
+                <p>Typography hierarchy, visual balance, accessibility, and subtle motion.</p>
+              </article>
+              <article class="interest-tile">
+                <h4>macOS &amp; Linux</h4>
+                <p>Experimenting with operating systems, shell workflows, and native tooling.</p>
+              </article>
+              <article class="interest-tile">
+                <h4>Developer Tooling</h4>
+                <p>Working comfortably across Git, GitHub, VS Code, Zed, and Xcode.</p>
+              </article>
+              <article class="interest-tile">
+                <h4>Emerging Tech &amp; IoT</h4>
+                <p>Exploring Generative AI, SwiftUI interfaces, and embedded microcontroller prototypes.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">02 · Education &amp; Foundations</p>
+          <h2 id="education-heading" class="section-title">Academic path and technical foundation.</h2>
+        </div>
+
+        <article class="education-card surface-card" data-reveal>
+          <div class="education-main">
+            <div class="education-meta">
+              <span class="badge badge-scarlet">Undergraduate Degree</span>
+              <span class="education-timeline">Currently Pursuing</span>
+            </div>
+            <h3 class="education-degree">Bachelor of Technology (B.Tech)</h3>
+            <p class="education-college">Malla Reddy College of Engineering &amp; Technology</p>
+            <p class="education-location">Hyderabad, Telangana, India</p>
+
+            <div class="education-details-grid">
+              <div class="detail-box">
+                <span class="detail-label">Academic Standing</span>
+                <span class="detail-value">CGPA: 7.63 / 10.0</span>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Primary Focus</span>
+                <span class="detail-value">Software Engineering &amp; Web Systems</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-coursework">
+            <h4>Relevant Coursework &amp; Learning Interests</h4>
+            <ul class="coursework-list">
+              <li>Programming Fundamentals &amp; C</li>
+              <li>Data Structures &amp; Algorithms</li>
+              <li>Web Technologies (HTML5, CSS3, JS)</li>
+              <li>Operating Systems &amp; Linux</li>
+              <li>Computer Networks</li>
+              <li>Embedded Systems &amp; IoT Prototyping</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Technical Skills -->
+        <div class="skills-block" aria-labelledby="skills-heading">
+          <div class="skills-header" data-reveal>
+            <div>
+              <h3 id="skills-heading" class="subsection-heading">Technical Skills</h3>
+              <p class="skills-subtitle">Organized by domain, distinguishing familiar tools from technologies I am
+                actively learning.</p>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter skills by familiarity">
+              <button type="button" class="filter-btn is-active" data-skill-filter="all"
+                aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-skill-filter="familiar"
+                aria-pressed="false">Familiar</button>
+              <button type="button" class="filter-btn" data-skill-filter="learning" aria-pressed="false">Learning &amp;
+                Exploring</button>
+              <button type="button" class="filter-btn" data-skill-filter="project" aria-pressed="false">Project
+                Exposure</button>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <article class="skill-category surface-card" data-reveal>
+              <h4 class="skill-category-title">Frontend</h4>
+              <ul class="skill-list">
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-category surface-card" data-reveal>
+              <h4 class="skill-category-title">Programming</h4>
+              <ul class="skill-list">
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">C</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="learning">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-tag tag-learning">Exploring</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-category surface-card" data-reveal>
+              <h4 class="skill-category-title">Development Tools</h4>
+              <ul class="skill-list">
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">Zed</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">Xcode</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-category surface-card" data-reveal>
+              <h4 class="skill-category-title">Technologies</h4>
+              <ul class="skill-list">
+                <li class="skill-item" data-level="learning">
+                  <span class="skill-name">React.js</span>
+                  <span class="skill-tag tag-learning">Learning</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">macOS</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="familiar">
+                  <span class="skill-name">Linux</span>
+                  <span class="skill-tag tag-familiar">Familiar</span>
+                </li>
+                <li class="skill-item" data-level="learning">
+                  <span class="skill-name">Swift / SwiftUI</span>
+                  <span class="skill-tag tag-learning">Exploring</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-category skill-category-wide surface-card" data-reveal>
+              <h4 class="skill-category-title">Hardware &amp; Embedded Systems</h4>
+              <ul class="skill-list skill-list-inline">
+                <li class="skill-item" data-level="project">
+                  <span class="skill-name">Arduino</span>
+                  <span class="skill-tag tag-project">Project Use</span>
+                </li>
+                <li class="skill-item" data-level="project">
+                  <span class="skill-name">ESP32</span>
+                  <span class="skill-tag tag-project">Project Use</span>
+                </li>
+                <li class="skill-item" data-level="project">
+                  <span class="skill-name">IoT</span>
+                  <span class="skill-tag tag-project">Project Use</span>
+                </li>
+                <li class="skill-item" data-level="project">
+                  <span class="skill-name">Ultrasonic &amp; IR Sensors</span>
+                  <span class="skill-tag tag-project">Project Use</span>
+                </li>
+                <li class="skill-item" data-level="project">
+                  <span class="skill-name">LoRa Communication</span>
+                  <span class="skill-tag tag-project">Project Exposure</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-header" data-reveal>
+          <div class="section-header">
+            <p class="section-kicker">03 · Selected Work</p>
+            <h2 id="projects-heading" class="section-title">Practical builds &amp; ongoing explorations.</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-project-filter="all"
+              aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-project-filter="hardware" aria-pressed="false">Hardware &amp;
+              IoT</button>
+            <button type="button" class="filter-btn" data-project-filter="frontend"
+              aria-pressed="false">Frontend</button>
+            <button type="button" class="filter-btn" data-project-filter="explorations" aria-pressed="false">AI &amp;
+              Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Featured Project 1 -->
+          <article class="project-card project-featured surface-card" data-category="hardware" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/project-blind-turn.svg"
+                alt="Diagram of the Blind Turn Warning System showing a curved ghat road, ultrasonic and IR detection zones, and microcontroller warning node"
+                width="800" height="480">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="badge badge-scarlet">Featured Hardware Project</span>
+                <span class="project-domain">Embedded Systems &amp; Road Safety</span>
+              </div>
+              <h3 class="project-title">Blind Turn Warning System – Smart Ghat Road Alert</h3>
+              <p class="project-desc">
+                A road-safety prototype designed to reduce collision risks at sharp blind turns on hilly ghat roads.
+                Using roadside sensors and microcontrollers, the system detects approaching vehicles around obscured
+                curves and triggers visual warnings for oncoming drivers.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Arduino UNO R4 Minima</li>
+                <li>ESP32 (earlier prototype)</li>
+                <li>Ultrasonic Sensors</li>
+                <li>IR Sensors</li>
+                <li>LED Matrix Displays</li>
+                <li>LoRa (architecture exploration)</li>
+              </ul>
+              <div class="project-footer-meta">
+                <span class="project-scope">Focus: Sensor Fusion &amp; Driver Alerting</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card surface-card" data-category="explorations" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/project-genai.svg"
+                alt="Node diagram representing prompt, context, and token experimentation in Generative AI" width="800"
+                height="480">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="badge badge-warm">Learning Lab</span>
+                <span class="project-domain">Emerging Tech</span>
+              </div>
+              <h3 class="project-title">Generative AI for Beginners</h3>
+              <p class="project-desc">
+                A structured learning and experimentation space focused on understanding generative AI fundamentals,
+                prompt design patterns, and practical everyday developer use cases.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Generative AI Concepts</li>
+                <li>Prompt Workflows</li>
+                <li>Python (exploring)</li>
+                <li>Documentation</li>
+              </ul>
+              <div class="project-footer-meta">
+                <span class="project-scope">Focus: Foundations &amp; Applied Workflows</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card surface-card" data-category="frontend" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/project-frontend.svg"
+                alt="Browser window layout showing CSS Grid and Flexbox interface experiments" width="800" height="480">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="badge badge-warm">Web Interfaces</span>
+                <span class="project-domain">Frontend Practice</span>
+              </div>
+              <h3 class="project-title">Frontend Development Experiments</h3>
+              <p class="project-desc">
+                A growing collection of responsive layouts, semantic web pages, and interactive UI components built
+                while practicing HTML5, CSS3, Flexbox, Grid, and vanilla JavaScript.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Flexbox &amp; Grid</li>
+                <li>Vanilla JavaScript (ES6+)</li>
+              </ul>
+              <div class="project-footer-meta">
+                <span class="project-scope">Focus: Responsive Layout &amp; Semantics</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card surface-card" data-category="explorations" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/project-os-tooling.svg"
+                alt="Terminal interface displaying macOS, Linux, and editor workflow configurations" width="800"
+                height="480">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="badge badge-warm">Systems &amp; Craft</span>
+                <span class="project-domain">Tooling &amp; OS</span>
+              </div>
+              <h3 class="project-title">Personal Technology Experiments</h3>
+              <p class="project-desc">
+                Hands-on explorations across macOS customization, Linux environments, editor setups, and interface
+                design details—studying how great developer tools stay fast and intuitive.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>macOS</li>
+                <li>Linux</li>
+                <li>Zed &amp; VS Code</li>
+                <li>Swift / SwiftUI (exploring)</li>
+              </ul>
+              <div class="project-footer-meta">
+                <span class="project-scope">Focus: OS Workflows &amp; Native UI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel surface-card" data-reveal>
+          <div class="contact-panel-copy">
+            <p class="section-kicker">04 · Contact</p>
+            <h2 id="contact-heading" class="section-title">Let's connect directly.</h2>
+            <p class="contact-lead">
+              Interested in discussing frontend engineering, embedded prototypes, operating systems, or project
+              collaborations? Reach out directly via email anytime.
+            </p>
+          </div>
+
+          <div class="contact-direct-card glass-surface">
+            <div class="contact-email-meta">
+              <span class="channel-label">Direct Email</span>
+              <a href="mailto:yuvanmichael8@gmail.com" class="contact-email-link">
+                yuvanmichael8@gmail.com
+              </a>
+              <p class="contact-location">Hyderabad, Telangana, India</p>
+            </div>
+
+            <div class="contact-direct-actions">
+              <a href="mailto:yuvanmichael8@gmail.com" class="btn btn-primary">
+                Send an Email
+              </a>
+              <button type="button" class="btn btn-secondary" data-copy-text="yuvanmichael8@gmail.com"
+                data-channel-label="Email address">
+                Copy Email
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Vemula Yuvan Michael Vivenzi</p>
+        <p class="footer-note">Hyderabad, India · Built with semantic HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Accessible UI Toast Notification -->
+  <div class="ui-toast" id="ui-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

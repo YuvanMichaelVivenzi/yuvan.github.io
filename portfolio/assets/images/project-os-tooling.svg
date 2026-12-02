@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" fill="none">
+  <defs>
+    <linearGradient id="bgOS" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B1918"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#bgOS)"/>
+
+  <!-- Terminal Window -->
+  <rect x="66" y="54" width="668" height="372" rx="16" fill="#23201E" stroke="#FAF8F5" stroke-opacity="0.12"/>
+  <path d="M66 70 C66 61.1634 73.1634 54 82 54 H718 C726.837 54 734 61.1634 734 70 V98 H66 V70 Z" fill="#2B2724"/>
+  <circle cx="94" cy="76" r="6" fill="#E12D39"/>
+  <circle cx="114" cy="76" r="6" fill="#F59E0B"/>
+  <circle cx="134" cy="76" r="6" fill="#FAF8F5" fill-opacity="0.25"/>
+  <text x="400" y="80" text-anchor="middle" fill="#FAF8F5" fill-opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">zsh — macOS &amp; Linux Environment</text>
+
+  <!-- Terminal Lines -->
+  <text x="98" y="140" fill="#FF6B5B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">~ $</text>
+  <text x="134" y="140" fill="#FAF8F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">uname -s &amp;&amp; ls ~/.config</text>
+
+  <text x="98" y="174" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Darwin / Linux   zed/   zsh/   git/   swift/</text>
+
+  <text x="98" y="216" fill="#FF6B5B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">~ $</text>
+  <text x="134" y="216" fill="#FAF8F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">cat workflow.json</text>
+
+  <!-- Config card inside terminal -->
+  <rect x="98" y="236" width="604" height="146" rx="12" fill="#181615" stroke="#FAF8F5" stroke-opacity="0.08"/>
+  <text x="122" y="268" fill="#F97316" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">"editors"</text>
+  <text x="206" y="268" fill="#FAF8F5" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">: ["VS Code", "Zed", "Xcode"],</text>
+
+  <text x="122" y="298" fill="#F97316" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">"systems"</text>
+  <text x="206" y="298" fill="#FAF8F5" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">: ["macOS", "Linux"],</text>
+
+  <text x="122" y="328" fill="#F97316" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">"exploring"</text>
+  <text x="220" y="328" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">: ["SwiftUI", "Shell Tooling", "UI Systems"]</text>
+
+  <rect x="122" y="352" width="10" height="16" fill="#E12D39"/>
+</svg>

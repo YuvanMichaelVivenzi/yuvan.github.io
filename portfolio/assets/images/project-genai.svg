@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" fill="none">
+  <defs>
+    <linearGradient id="bgAI" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF8F3"/>
+      <stop offset="100%" stop-color="#F6EAE0"/>
+    </linearGradient>
+    <linearGradient id="nodeAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E12D39"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#bgAI)"/>
+
+  <!-- Subtle dot matrix -->
+  <g fill="#141413" fill-opacity="0.08">
+    <circle cx="80" cy="80" r="2"/><circle cx="140" cy="80" r="2"/><circle cx="200" cy="80" r="2"/><circle cx="260" cy="80" r="2"/>
+    <circle cx="540" cy="80" r="2"/><circle cx="600" cy="80" r="2"/><circle cx="660" cy="80" r="2"/><circle cx="720" cy="80" r="2"/>
+    <circle cx="80" cy="400" r="2"/><circle cx="140" cy="400" r="2"/><circle cx="200" cy="400" r="2"/><circle cx="260" cy="400" r="2"/>
+    <circle cx="540" cy="400" r="2"/><circle cx="600" cy="400" r="2"/><circle cx="660" cy="400" r="2"/><circle cx="720" cy="400" r="2"/>
+  </g>
+
+  <!-- Connection paths -->
+  <path d="M190 155 C270 155, 290 240, 370 240" stroke="#E12D39" stroke-opacity="0.45" stroke-width="2.5"/>
+  <path d="M190 240 L370 240" stroke="#F97316" stroke-opacity="0.55" stroke-width="2.5"/>
+  <path d="M190 325 C270 325, 290 240, 370 240" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="2.5"/>
+  <path d="M450 240 C530 240, 540 175, 610 175" stroke="#E12D39" stroke-opacity="0.5" stroke-width="2.5"/>
+  <path d="M450 240 C530 240, 540 305, 610 305" stroke="#F97316" stroke-opacity="0.5" stroke-width="2.5"/>
+
+  <!-- Left Input Nodes -->
+  <rect x="76" y="130" width="118" height="50" rx="12" fill="#FFFFFF" stroke="#141413" stroke-opacity="0.1"/>
+  <text x="135" y="160" text-anchor="middle" fill="#141413" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">PROMPT</text>
+
+  <rect x="76" y="215" width="118" height="50" rx="12" fill="#FFFFFF" stroke="#141413" stroke-opacity="0.1"/>
+  <text x="135" y="245" text-anchor="middle" fill="#141413" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">CONTEXT</text>
+
+  <rect x="76" y="300" width="118" height="50" rx="12" fill="#FFFFFF" stroke="#141413" stroke-opacity="0.1"/>
+  <text x="135" y="330" text-anchor="middle" fill="#141413" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">TOKENS</text>
+
+  <!-- Central Generative Engine Circle -->
+  <circle cx="410" cy="240" r="64" fill="#141413"/>
+  <circle cx="410" cy="240" r="52" stroke="url(#nodeAccent)" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M410 212 L416 234 L438 240 L416 246 L410 268 L404 246 L382 240 L404 234 Z" fill="#FF6B5B"/>
+
+  <!-- Output Cards -->
+  <rect x="610" y="138" width="124" height="74" rx="14" fill="#FFFFFF" stroke="#E12D39" stroke-opacity="0.25"/>
+  <rect x="626" y="156" width="60" height="8" rx="4" fill="#E12D39" fill-opacity="0.8"/>
+  <rect x="626" y="174" width="90" height="7" rx="3.5" fill="#141413" fill-opacity="0.18"/>
+  <rect x="626" y="189" width="72" height="7" rx="3.5" fill="#141413" fill-opacity="0.12"/>
+
+  <rect x="610" y="268" width="124" height="74" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <rect x="626" y="286" width="54" height="8" rx="4" fill="#F97316"/>
+  <rect x="626" y="304" width="88" height="7" rx="3.5" fill="#141413" fill-opacity="0.18"/>
+  <rect x="626" y="319" width="66" height="7" rx="3.5" fill="#141413" fill-opacity="0.12"/>
+
+  <text x="410" y="420" text-anchor="middle" fill="#141413" fill-opacity="0.62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">GENERATIVE AI CONCEPTS &amp; EXPERIMENTS</text>
+</svg>
